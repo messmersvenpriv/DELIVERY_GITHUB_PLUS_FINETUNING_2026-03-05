@@ -10,6 +10,20 @@ Contains histogram plots for the three finetuning stages:
 - `s2_quick`
 - `s3_full`
 
+Each stage folder now includes:
+- PCB before/after histograms (`pcb_before_*`, `pcb_after_*`)
+- PTB-XL before/after histograms (`ptbxl_*` subfolders)
+
+Additional grouped views were added for easier interpretation:
+- `original_model_performance/`
+	- run-specific `before` artifacts grouped per stage (`s1_simple`, `s2_quick`, `s3_full`)
+- `after_finetuning_per_run/`
+	- run-specific `after` artifacts grouped per stage (`s1_simple`, `s2_quick`, `s3_full`)
+
+Important:
+- `before` means baseline evaluation of the corresponding run setup, not automatically identical image files across all runs.
+- Even when using the same base checkpoint, `before` plots can differ because evaluation settings/splits/windows can differ between runs.
+
 ### 2) `scripts/`
 Contains the finetuning-related scripts used in this workflow:
 - `finetune_compare.py`
@@ -20,7 +34,13 @@ Contains the finetuning-related scripts used in this workflow:
 
 ### 3) `ckpt/`
 Contains the latest best checkpoint from the balanced full run:
-- `best_full.ckpt`
+- `finetuned_20260305.ckpt`
+
+### 4) `rejected_examples_latest/`
+Contains 10 rejected-segment examples generated with the latest checkpoint:
+- `plots/*.png` (GT vs AI with main fiducials and phase/on-off rows)
+- `annotated_csv/*.csv` (original GT plus predicted label columns)
+- `summary.json` (source files, checkpoint, output metadata)
 
 ## Notes
 

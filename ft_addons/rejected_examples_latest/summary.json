@@ -1,0 +1,68 @@
+{
+  "checkpoint": "C:\\RnD\\HKA_EKG_Signalverarbeitung-main\\HKA_EKG_Signalverarbeitung-main\\DELIVERY_GITHUB_PLUS_FINETUNING_2026-03-05\\ft_addons\\ckpt\\finetuned_20260305.ckpt",
+  "input_dir": "C:\\RnD\\HKA_EKG_Signalverarbeitung-main\\HKA_EKG_Signalverarbeitung-main\\dataset_pcb\\rejected (1)\\csv",
+  "output_dir": "C:\\RnD\\HKA_EKG_Signalverarbeitung-main\\HKA_EKG_Signalverarbeitung-main\\DELIVERY_GITHUB_PLUS_FINETUNING_2026-03-05\\ft_addons\\rejected_examples_latest",
+  "n_selected_files": 10,
+  "files": [
+    {
+      "file": "1.csv",
+      "plot": "plots\\1_gt_ai_phases.png",
+      "annotated_csv": "annotated_csv\\1.csv",
+      "n_samples": 5000
+    },
+    {
+      "file": "2.csv",
+      "plot": "plots\\2_gt_ai_phases.png",
+      "annotated_csv": "annotated_csv\\2.csv",
+      "n_samples": 5000
+    },
+    {
+      "file": "3.csv",
+      "plot": "plots\\3_gt_ai_phases.png",
+      "annotated_csv": "annotated_csv\\3.csv",
+      "n_samples": 5000
+    },
+    {
+      "file": "4.csv",
+      "plot": "plots\\4_gt_ai_phases.png",
+      "annotated_csv": "annotated_csv\\4.csv",
+      "n_samples": 5000
+    },
+    {
+      "file": "5.csv",
+      "plot": "plots\\5_gt_ai_phases.png",
+      "annotated_csv": "annotated_csv\\5.csv",
+      "n_samples": 5000
+    },
+    {
+      "file": "6.csv",
+      "plot": "plots\\6_gt_ai_phases.png",
+      "annotated_csv": "annotated_csv\\6.csv",
+      "n_samples": 5000
+    },
+    {
+      "file": "7.csv",
+      "plot": "plots\\7_gt_ai_phases.png",
+      "annotated_csv": "annotated_csv\\7.csv",
+      "n_samples": 5000
+    },
+    {
+      "file": "8.csv",
+      "plot": "plots\\8_gt_ai_phases.png",
+      "annotated_csv": "annotated_csv\\8.csv",
+      "n_samples": 5000
+    },
+    {
+      "file": "9.csv",
+      "plot": "plots\\9_gt_ai_phases.png",
+      "annotated_csv": "annotated_csv\\9.csv",
+      "n_samples": 5000
+    },
+    {
+      "file": "10.csv",
+      "plot": "plots\\10_gt_ai_phases.png",
+      "annotated_csv": "annotated_csv\\10.csv",
+      "n_samples": 5000
+    }
+  ]
+}
