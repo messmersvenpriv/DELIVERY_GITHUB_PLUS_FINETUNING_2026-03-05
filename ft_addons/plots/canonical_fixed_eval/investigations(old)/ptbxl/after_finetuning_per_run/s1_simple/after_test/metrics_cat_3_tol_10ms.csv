@@ -1,0 +1,2 @@
+category,var_onset,std_onset,var_offset,std_offset,tolerance_ms,n_onset_samples,n_offset_samples
+3,579.4148503464648,24.071037583504058,580.1102669609927,24.085478341959345,10,3607,3607

@@ -173,3 +173,4 @@ HKA-EKG-Signalverarbeitung_Lead_V5/*
 HKA-EKG-Signalverarbeitung_12-Lead/*
 HKA-EKG-Signalverarbeitung_V5_centeredpeaks/*
 ft_addons/ckpt/*.ckpt
+ft_addons/canonical_eval/

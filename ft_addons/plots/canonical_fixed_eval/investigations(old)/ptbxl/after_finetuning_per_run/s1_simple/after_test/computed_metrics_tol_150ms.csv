@@ -1,0 +1,2 @@
+tp_onset_global,fp_onset_global,fn_onset_global,tp_offset_global,fp_offset_global,fn_offset_global,sensitivity_onset_global,sensitivity_offset_global,ppv_onset_global,ppv_offset_global,f1_onset_global,f1_offset_global
+tensor(8670),tensor(5503),tensor(2696),tensor(10255),tensor(5107),tensor(1601),tensor(0.7628),tensor(0.8650),tensor(0.6117),tensor(0.6676),tensor(0.6790),tensor(0.7535)

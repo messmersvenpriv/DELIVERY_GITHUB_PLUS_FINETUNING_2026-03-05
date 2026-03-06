@@ -1,0 +1,43 @@
+{
+  "dataset": "pcb",
+  "source_dataset_dir": "C:\\RnD\\HKA_EKG_Signalverarbeitung-main\\HKA_EKG_Signalverarbeitung-main\\dataset_pcb",
+  "split_dir": "C:\\RnD\\HKA_EKG_Signalverarbeitung-main\\HKA_EKG_Signalverarbeitung-main\\DELIVERY_GITHUB_PLUS_FINETUNING_2026-03-05\\ft_addons\\canonical_eval\\pcb_split",
+  "output_dir": "C:\\RnD\\HKA_EKG_Signalverarbeitung-main\\HKA_EKG_Signalverarbeitung-main\\DELIVERY_GITHUB_PLUS_FINETUNING_2026-03-05\\ft_addons\\plots\\canonical_fixed_eval",
+  "config": {
+    "source_dataset_dir": "C:\\RnD\\HKA_EKG_Signalverarbeitung-main\\HKA_EKG_Signalverarbeitung-main\\dataset_pcb",
+    "path_to_data": "C:\\RnD\\HKA_EKG_Signalverarbeitung-main\\HKA_EKG_Signalverarbeitung-main\\DELIVERY_GITHUB_PLUS_FINETUNING_2026-03-05\\ft_addons\\canonical_eval\\pcb_split",
+    "seed": 42,
+    "split_train_ratio": 0.8,
+    "split_val_ratio": 0.1,
+    "split_test_ratio": 0.1,
+    "resplit_existing": true,
+    "batch_size": 16,
+    "num_workers": 0,
+    "persistent_workers": false,
+    "feature_list": [
+      "P-wave",
+      "P-peak",
+      "QRS-complex",
+      "R-peak",
+      "T-wave",
+      "T-peak"
+    ],
+    "data_cols": [
+      "V5"
+    ],
+    "train_windows_per_file": 1,
+    "val_windows_per_file": 2,
+    "test_windows_per_file": 8,
+    "deterministic_eval_windows": true,
+    "use_nms": true,
+    "nms_window_size": 100,
+    "save_test_plots": false
+  },
+  "baseline_checkpoint": "C:\\RnD\\HKA_EKG_Signalverarbeitung-main\\HKA_EKG_Signalverarbeitung-main\\evaluation\\ptbxl_v5_from_scratch_gpu_2026-03-03_09-57-31\\checkpoints\\best.ckpt",
+  "after_checkpoints": {
+    "s1_simple": "C:\\RnD\\HKA_EKG_Signalverarbeitung-main\\HKA_EKG_Signalverarbeitung-main\\models_local\\finetune_pcb_from_ptbxl_2026_03_03_2026-03-03_20-38-29\\checkpoints\\best.ckpt",
+    "s2_quick": "C:\\RnD\\HKA_EKG_Signalverarbeitung-main\\HKA_EKG_Signalverarbeitung-main\\models_local\\finetune_pcb_from_ptbxl_balanced_quick_2026-03-04_09-15-32\\checkpoints\\best.ckpt",
+    "s3_full": "C:\\RnD\\HKA_EKG_Signalverarbeitung-main\\HKA_EKG_Signalverarbeitung-main\\models_local\\finetune_pcb_from_ptbxl_balanced_2026-03-04_14-52-59\\checkpoints\\best.ckpt"
+  },
+  "summary_csv": "C:\\RnD\\HKA_EKG_Signalverarbeitung-main\\HKA_EKG_Signalverarbeitung-main\\DELIVERY_GITHUB_PLUS_FINETUNING_2026-03-05\\ft_addons\\plots\\canonical_fixed_eval\\pcb_jaccard_loss_summary.csv"
+}
